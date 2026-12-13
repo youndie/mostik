@@ -2,9 +2,9 @@ rootProject.name = "mostik"
 
 pluginManagement {
     repositories {
-        gradlePluginPortal()
-        mavenCentral()
-
+        // First, and filtered: an error from any repository in front of it (Central answers GitHub
+        // runners 429) fails the plugin lookup as "was not found", with no status code, though the
+        // plugin is right here. See sborka's docs/migration.md.
         // WRITTEN OUT BY HAND, AND IT HAS TO BE. `pluginManagement` is evaluated before any settings
         // plugin is applied — including sborka's, which is fetched through it — so the repositories
         // that plugin brings arrive too late to resolve a plugin.
@@ -20,6 +20,9 @@ pluginManagement {
             name = "wip-snapshots"
             content { includeGroupByRegex("io\\.github\\.youndie.*") }
         }
+        gradlePluginPortal()
+        mavenCentral()
+
     }
 }
 
