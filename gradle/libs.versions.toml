@@ -6,7 +6,7 @@
 [versions]
 
 # The shared build conventions. One number: every sborka plugin below takes its version from here.
-sborka = "0.5.0.142"
+sborka = "0.5.0.154"
 
 # NOT HERE ANY MORE. The compiler comes from `wip`, the catalog a sborka release publishes.
 #
@@ -73,6 +73,7 @@ kafkakn-core = { module = "io.github.youndie.kafkakn:kafkakn-core", version.ref 
 
 sborkaKmp = { id = "io.github.youndie.sborka.kmp", version.ref = "sborka" }
 sborkaLint = { id = "io.github.youndie.sborka.lint", version.ref = "sborka" }
+sborkaMutation = { id = "io.github.youndie.sborka.mutation", version.ref = "sborka" }
 sborkaNativeService = { id = "io.github.youndie.sborka.native-service", version.ref = "sborka" }
 
 # Generates the `KoreBuildIdentity` object `/version` serves, as a Kotlin source that is an INPUT of
